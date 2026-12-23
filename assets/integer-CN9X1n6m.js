@@ -1,1 +1,0 @@
-import{C as e,d as t}from"./types-DDuYGHw4.js";function n(n,r=0,i){if(!n||n===`-`)return t(e[74]);let a=Number(n);return!/^-?\d+$/.test(n)||!Number.isSafeInteger(a)||a<r||i!==void 0&&a>i?t(e[75],r,i??`∞`):``}export{n as t};

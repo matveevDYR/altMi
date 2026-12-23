@@ -1,0 +1,1 @@
+import{C as e,d as t}from"./types-BdpEBTVC.js";function n(n,r=0,i){if(!n||n===`-`)return t(e[88]);let a=Number(n);return!/^-?\d+$/.test(n)||!Number.isSafeInteger(a)||a<r||i!==void 0&&a>i?t(e[89],r,i??`∞`):``}export{n as t};

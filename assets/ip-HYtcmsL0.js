@@ -1,0 +1,1 @@
+import{o as e}from"./validation-DZK58JxL.js";function t(t,n){if(!e(t)||!e(n))return``;let r=t.split(`.`),i=n.split(`.`),a=!0,o=r.map((e,t)=>(a&&=i[t]===`255`,a?e:``));return o.some(Boolean)&&o.some(e=>!e)?o.join(`.`):``}export{t};
