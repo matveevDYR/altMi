@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+  <style>
+    #success, #error { display: none; }
+    #success:target, #error:target { display: inline; }
+    #success:target ~ #settings, #error:target ~ #settings { display: none; }
+  </style>
+  <g stroke="#171717" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <g id="paper" fill="#fff">
+      <path d="M66 26h108l60 60v170a18 18 0 0 1-18 18H84a18 18 0 0 1-18-18Z"/>
+      <path id="fold" d="M174 26v60h60" fill="none"/>
+    </g>
+    <g id="success" fill="none" stroke="#171717">
+      <circle cx="150" cy="175" r="49"/>
+      <path d="m125 175 17 17 30-34"/>
+    </g>
+    <g id="error" fill="none" stroke="#171717">
+      <circle cx="150" cy="175" r="49"/>
+      <path d="m129 154 42 42m0-42-42 42"/>
+    </g>
+    <g id="settings">
+      <g id="slider-1">
+        <path d="M97 146h106"/>
+        <circle cx="126" cy="146" r="15" fill="#fff"/>
+      </g>
+      <g id="slider-2">
+        <path d="M97 204h106"/>
+        <circle cx="174" cy="204" r="15" fill="#fff"/>
+      </g>
+    </g>
+  </g>
+</svg>
