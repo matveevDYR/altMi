@@ -1,0 +1,1 @@
+export{t as loadInternet,n as loadLan}from"./network-C1AEJi5i.js";
